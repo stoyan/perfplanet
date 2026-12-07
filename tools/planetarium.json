@@ -216,5 +216,11 @@
     "feed": "https://blog.patrickmeenan.com/atom.xml",
     "twitter": "patmeenan",
     "bsky": "patmeenan.com"
+  },
+  {
+    "blog": "https://pagebench.dev/blog",
+    "name": "Kaloyan Chernev (PageBench)",
+    "feed": "https://pagebench.dev/blog/feed.xml",
+    "twitter": "KaloyanChernev"
   }
 ]
